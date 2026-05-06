@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>看護師の婚活なら白衣コン｜不規則な生活でも安心の結婚相談所</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: #faf7f9; color: #2c2a30; }
+  .nav { background: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0e8f0; position: sticky; top: 0; z-index: 10; box-shadow: 0 1px 8px rgba(0,0,0,0.04); }
+  .logo { font-size: 15px; font-weight: 700; color: #c0428a; letter-spacing: 1px; }
+  .hero { background: linear-gradient(135deg, #6b1f8a 0%, #c0428a 100%); color: white; padding: 64px 24px 80px; text-align: center; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; top: -60px; right: -40px; width: 240px; height: 240px; background: rgba(255,255,255,0.05); border-radius: 50%; }
+  .hero::after { content: ''; position: absolute; bottom: -80px; left: -20px; width: 200px; height: 200px; background: rgba(255,255,255,0.04); border-radius: 50%; }
+  .hero-label { display: inline-block; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); border-radius: 20px; padding: 4px 16px; font-size: 11px; letter-spacing: 2px; margin-bottom: 20px; }
+  .hero h1 { font-size: 2rem; font-weight: 900; line-height: 1.4; margin-bottom: 16px; position: relative; z-index: 1; }
+  .hero h1 em { color: #ffd6ef; font-style: normal; }
+  .hero p { font-size: 14px; opacity: 0.9; max-width: 500px; margin: 0 auto 32px; line-height: 1.9; position: relative; z-index: 1; }
+  .hero-btn { display: inline-block; background: white; color: #c0428a; padding: 16px 40px; border-radius: 30px; font-weight: 900; font-size: 15px; text-decoration: none; position: relative; z-index: 1; }
+  .section { padding: 56px 24px; max-width: 700px; margin: 0 auto; }
+  .section-label { font-size: 11px; letter-spacing: 3px; color: #c0428a; margin-bottom: 8px; font-weight: 700; }
+  .section-title { font-size: 20px; font-weight: 700; color: #2c2a30; margin-bottom: 28px; line-height: 1.5; }
+  .point-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+  .point-card { background: #fff; border-radius: 12px; padding: 24px 20px; border: 1px solid #f0e8f0; box-shadow: 0 2px 12px rgba(192,66,138,0.06); }
+  .point-icon { font-size: 32px; margin-bottom: 14px; }
+  .point-title { font-size: 14px; font-weight: 700; color: #2c2a30; margin-bottom: 8px; line-height: 1.5; }
+  .point-desc { font-size: 12px; color: #888; line-height: 1.8; }
+  .price-section { background: linear-gradient(135deg, #fff0f8 0%, #faf7f9 100%); padding: 56px 24px; }
+  .price-box { background: #fff; border-radius: 16px; max-width: 500px; margin: 0 auto; padding: 32px 28px; border: 2px solid #f0c0de; box-shadow: 0 4px 24px rgba(192,66,138,0.1); text-align: center; }
+  .price-tag { font-size: 11px; color: #c0428a; font-weight: 700; letter-spacing: 2px; margin-bottom: 12px; }
+  .price-discount { font-size: 15px; color: #888; margin-bottom: 8px; }
+  .price-main { font-size: 2.4rem; font-weight: 900; color: #c0428a; line-height: 1; margin-bottom: 8px; }
+  .price-main span { font-size: 16px; color: #aaa; font-weight: 400; }
+  .price-note { font-size: 12px; color: #888; margin-bottom: 24px; }
+  .cta-btn { display: inline-block; background: linear-gradient(135deg, #6b1f8a, #c0428a); color: white; padding: 16px 40px; border-radius: 30px; font-weight: 900; font-size: 15px; text-decoration: none; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 32px; }
+  .stat { text-align: center; }
+  .stat-num { font-size: 2rem; font-weight: 900; color: #c0428a; }
+  .stat-label { font-size: 11px; color: #888; margin-top: 4px; }
+  .worry-list { list-style: none; }
+  .worry-list li { background: #fff; border-radius: 10px; padding: 16px 20px; margin-bottom: 10px; border-left: 4px solid #c0428a; font-size: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+  .worry-list li::before { content: '😔 '; }
+  .solve-list { list-style: none; margin-top: 16px; }
+  .solve-list li { background: linear-gradient(135deg, #fff0f8, #fff); border-radius: 10px; padding: 16px 20px; margin-bottom: 10px; border-left: 4px solid #6b1f8a; font-size: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+  .solve-list li::before { content: '✅ '; }
+  .cta-section { background: linear-gradient(135deg, #6b1f8a 0%, #c0428a 100%); padding: 56px 24px; text-align: center; color: white; }
+  .cta-section h2 { font-size: 22px; font-weight: 900; margin-bottom: 12px; }
+  .cta-section p { font-size: 13px; opacity: 0.85; margin-bottom: 28px; }
+  .cta-btn-white { display: inline-block; background: white; color: #c0428a; padding: 16px 40px; border-radius: 30px; font-weight: 900; font-size: 15px; text-decoration: none; }
+  .disclaimer { font-size: 11px; color: #aaa; text-align: center; padding: 24px; line-height: 1.8; background: #fff; }
+  .tag { display: inline-block; background: #fff0f8; border: 1px solid #f0c0de; border-radius: 20px; font-size: 11px; color: #c0428a; padding: 4px 12px; margin: 4px; }
+  @media (max-width: 480px) { .hero h1 { font-size: 1.6rem; } .stats { grid-template-columns: repeat(3, 1fr); } }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="logo">💍 婚活ナビ for Nurse</div>
+  <div style="font-size:12px; color:#888;">看護師の婚活情報サイト</div>
+</nav>
+
+<div class="hero">
+  <div class="hero-label">👩‍⚕️ 看護師専門の結婚相談所</div>
+  <h1>不規則な勤務でも<br><em>出会いをあきらめない</em><br>看護師のための婚活</h1>
+  <p>平日休みでも参加できる・男性カウンセラーに相談できる。看護師のライフスタイルに合わせた専門プランで、あなたの婚活をサポートします。</p>
+  <a href="https://px.a8.net/svt/ejp?a8mat=4B1V1W+3QK1T6+32P0+BXQOH" class="hero-btn">無料カウンセリングを予約する →</a>
+</div>
+
+<div style="background:#fff; padding: 40px 24px;">
+  <div style="max-width:700px; margin: 0 auto;">
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num">約8割</div>
+        <div class="stat-label">無料カウンセリング<br>来社率</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">約9割</div>
+        <div class="stat-label">カウンセリング後<br>入会率</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3割引</div>
+        <div class="stat-label">平日限定<br>特別価格</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="background:#faf7f9; padding: 56px 0;">
+  <div class="section">
+    <div class="section-label">TROUBLE</div>
+    <div class="section-title">看護師さんが婚活で<br>困っていること、ありませんか？</div>
+    <ul class="worry-list">
+      <li>シフト制で土日が休めないから婚活イベントに参加できない</li>
+      <li>職場は女性ばかりで出会いの機会がほとんどない</li>
+      <li>交際しても相手とスケジュールが合わなくて続かない</li>
+      <li>仕事が忙しすぎて婚活に時間を使えない</li>
+    </ul>
+
+    <div style="text-align:center; margin: 24px 0; font-size:20px;">↓</div>
+
+    <div class="section-label">SOLUTION</div>
+    <div class="section-title" style="margin-top:8px;">白衣コンなら<br>全部解決できます</div>
+    <ul class="solve-list">
+      <li>平日限定プランで通常より<strong>3割引</strong>で参加できる</li>
+      <li>看護師専門カウンセラーが出会いから交際までサポート</li>
+      <li>男性カウンセラーへのオンラインチャット相談が可能</li>
+      <li>看護師の事情を熟知したサポートで高い成婚実績あり</li>
+    </ul>
+  </div>
+</div>
+
+<div style="background:#fff; padding: 56px 0;">
+  <div class="section">
+    <div class="section-label">FEATURES</div>
+    <div class="section-title">白衣コンが選ばれる3つの理由</div>
+    <div class="point-grid">
+      <div class="point-card">
+        <div class="point-icon">📅</div>
+        <div class="point-title">平日限定プランで<br>3割引き</div>
+        <div class="point-desc">土日が休めない看護師さんのために平日限定サービスを提供。通常より3割引きでご利用いただけます。</div>
+      </div>
+      <div class="point-card">
+        <div class="point-icon">💬</div>
+        <div class="point-title">男性カウンセラーに<br>オンライン相談</div>
+        <div class="point-desc">異性との交流が少ない看護師さんのために、男性カウンセラーとのグループトークサービスを提供しています。</div>
+      </div>
+      <div class="point-card">
+        <div class="point-icon">💍</div>
+        <div class="point-title">看護師専門の<br>高い成婚実績</div>
+        <div class="point-desc">多くの看護師を成婚させてきた実績から、看護師さんの悩みや事情を熟知したサポートが可能です。</div>
+      </div>
+    </div>
+    <div style="margin-top:16px;">
+      <span class="tag">20代〜40代対応</span>
+      <span class="tag">女性看護師専門</span>
+      <span class="tag">平日プランあり</span>
+      <span class="tag">オンライン相談OK</span>
+    </div>
+  </div>
+</div>
+
+<div class="price-section">
+  <div style="max-width:700px; margin:0 auto;">
+    <div style="text-align:center; margin-bottom:24px;">
+      <div class="section-label">PLAN</div>
+      <div class="section-title" style="margin-bottom:0;">平日限定特別プラン</div>
+    </div>
+    <div class="price-box">
+      <div class="price-tag">👩‍⚕️ 看護師限定</div>
+      <div class="price-discount">通常料金より</div>
+      <div class="price-main">3割引 <span>で提供</span></div>
+      <div class="price-note">平日限定プラン ／ 食事指導・カウンセリングつき</div>
+      <a href="https://px.a8.net/svt/ejp?a8mat=4B1V1W+3QK1T6+32P0+BXQOH" class="cta-btn">無料カウンセリングを予約する →</a>
+      <div style="font-size:11px; color:#aaa; margin-top:12px;">※まずは無料カウンセリングからご相談ください</div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-section">
+  <h2>まずは無料カウンセリングから</h2>
+  <p>料金・プラン内容・スケジュールなど、気軽に相談できます<br>看護師専門カウンセラーが丁寧に対応します</p>
+  <a href="https://px.a8.net/svt/ejp?a8mat=4B1V1W+3QK1T6+32P0+BXQOH" class="cta-btn-white">無料カウンセリングを予約する →</a>
+</div>
+
+<div class="disclaimer">
+  ※本ページは広告・アフィリエイトを含みます。<br>
+  ※掲載内容は公開情報をもとに編集しております。<br>
+  ※料金・サービス内容は変更になる場合があります。最新情報は公式サイトをご確認ください。<br>
+  ※対象は女性看護師の方となります。
+</div>
+
+</body>
+</html>
